@@ -5,7 +5,6 @@ import jakarta.persistence.EntityManager;
 
 import java.util.List;
 
-// Repositorio JPA para CRUD de Animal (Cachorro e Gato)
 public class AnimalRepository {
 
     public void salvar(Animal animal) {

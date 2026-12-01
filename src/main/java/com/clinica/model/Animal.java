@@ -12,7 +12,6 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
-// Classe abstrata Animal (Abstracao, Heranca e Polimorfismo)
 @Entity
 @Table(name = "animais")
 @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
@@ -42,7 +41,6 @@ public abstract class Animal {
         this.tutor = tutor;
     }
 
-    // Metodos abstratos para aplicar polimorfismo nas classes filhas
     public abstract double calcularValorConsulta();
 
     public abstract String getTipo();

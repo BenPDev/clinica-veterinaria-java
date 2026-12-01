@@ -6,7 +6,7 @@
 
     <groupId>com.clinica</groupId>
     <artifactId>clinica-veterinaria</artifactId>
-    <version>1.0.0</version>
+    <version>1.0</version>
 
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
@@ -14,25 +14,16 @@
     </properties>
 
     <dependencies>
-        <!-- JPA com Hibernate -->
         <dependency>
             <groupId>org.hibernate.orm</groupId>
             <artifactId>hibernate-core</artifactId>
             <version>6.6.4.Final</version>
         </dependency>
 
-        <!-- Banco de Dados H2 -->
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
             <version>2.3.232</version>
-        </dependency>
-
-        <!-- Logger simples -->
-        <dependency>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-simple</artifactId>
-            <version>2.0.16</version>
         </dependency>
     </dependencies>
 

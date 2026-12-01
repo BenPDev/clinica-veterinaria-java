@@ -11,7 +11,6 @@ import com.clinica.service.TutorService;
 import java.util.List;
 import java.util.Scanner;
 
-// Classe principal com o menu interativo no console
 public class Main {
 
     private static Scanner scanner = new Scanner(System.in);
@@ -22,16 +21,15 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Iniciando sistema da Clinica Veterinaria...");
 
-        // Inicializa o JPA (cria tabelas tutores e animais) e depois cria tabela consultas via JDBC
         ConexaoBanco.getEntityManager().close();
         ConexaoBanco.criarTabelaConsultas();
 
         int opcao = -1;
         while (opcao != 0) {
             System.out.println("\n=== CLINICA VETERINARIA ===");
-            System.out.println("1 - Tutores (JPA)");
-            System.out.println("2 - Animais (JPA / Heranca)");
-            System.out.println("3 - Consultas (JDBC)");
+            System.out.println("1 - Tutores");
+            System.out.println("2 - Animais");
+            System.out.println("3 - Consultas");
             System.out.println("0 - Sair");
             System.out.print("Escolha uma opcao: ");
 
@@ -194,7 +192,7 @@ public class Main {
     }
 
     private static void menuConsultas() {
-        System.out.println("\n--- MENU CONSULTAS (JDBC) ---");
+        System.out.println("\n--- MENU CONSULTAS ---");
         System.out.println("1 - Agendar consulta");
         System.out.println("2 - Listar consultas");
         System.out.println("3 - Atualizar consulta");

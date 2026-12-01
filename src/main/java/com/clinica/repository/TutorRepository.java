@@ -5,7 +5,6 @@ import jakarta.persistence.EntityManager;
 
 import java.util.List;
 
-// Repositorio JPA para CRUD de Tutor
 public class TutorRepository {
 
     public void salvar(Tutor tutor) {

@@ -3,7 +3,6 @@ package com.clinica.model;
 import jakarta.persistence.DiscriminatorValue;
 import jakarta.persistence.Entity;
 
-// Heranca: Gato herda atributos e metodos de Animal
 @Entity
 @DiscriminatorValue("GATO")
 public class Gato extends Animal {

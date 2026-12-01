@@ -9,7 +9,6 @@ import com.clinica.repository.TutorRepository;
 
 import java.util.List;
 
-// Regras de negocio para Animal
 public class AnimalService {
 
     private AnimalRepository animalRepository = new AnimalRepository();

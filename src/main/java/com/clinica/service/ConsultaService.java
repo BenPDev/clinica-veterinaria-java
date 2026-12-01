@@ -7,7 +7,6 @@ import com.clinica.repository.ConsultaRepository;
 
 import java.util.List;
 
-// Regras de negocio para Consulta (usando polimorfismo de Animal + JDBC)
 public class ConsultaService {
 
     private ConsultaRepository consultaRepository = new ConsultaRepository();
@@ -25,7 +24,6 @@ public class ConsultaService {
             throw new IllegalArgumentException("O motivo da consulta nao pode ficar vazio.");
         }
 
-        // Polimorfismo: o valor varia conforme o tipo do animal (Cachorro = 120, Gato = 100)
         double valor = animal.calcularValorConsulta();
 
         Consulta consulta = new Consulta(animalId, data.trim(), motivo.trim(), valor);

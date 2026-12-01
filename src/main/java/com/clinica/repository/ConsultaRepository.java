@@ -10,7 +10,6 @@ import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.List;
 
-// Repositorio JDBC puro para CRUD completo de Consulta
 public class ConsultaRepository {
 
     public void salvar(Consulta consulta) {

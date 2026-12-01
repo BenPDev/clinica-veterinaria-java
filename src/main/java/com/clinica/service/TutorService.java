@@ -5,7 +5,6 @@ import com.clinica.repository.TutorRepository;
 
 import java.util.List;
 
-// Regras de negocio para Tutor
 public class TutorService {
 
     private TutorRepository repository = new TutorRepository();

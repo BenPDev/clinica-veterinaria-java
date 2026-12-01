@@ -1,6 +1,5 @@
 package com.clinica.model;
 
-// Classe Consulta (persistida usando JDBC puro)
 public class Consulta {
 
     private Long id;
@@ -8,7 +7,7 @@ public class Consulta {
     private String data;
     private String motivo;
     private double valor;
-    private String nomeAnimal; // Usado para mostrar o nome do animal na listagem
+    private String nomeAnimal;
 
     public Consulta() {
     }
